@@ -1,0 +1,22 @@
+{
+  "name": "nodejs-project-management",
+  "version": "1.0.0",
+  "description": "Node.js project for understanding project management",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Leela265/nodejs-project-management.git"
+  },
+  "author": "Leela",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Leela265/nodejs-project-management/issues"
+  },
+  "homepage": "https://github.com/Leela265/nodejs-project-management#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
